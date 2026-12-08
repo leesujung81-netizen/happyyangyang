@@ -2166,6 +2166,7 @@ function calNext() { _calM++; if(_calM>11){_calM=0;_calY++;} renderCal(); }
 // ─────────────────────────────────────────────────────────────
 const BASE='https://d1pviohoskiraj.cloudfront.net/room/';
 const IMGS=[
+  'gallery/xmas_room.jpg','gallery/sunset_view.jpg',
   '728fcce1-9f2f-439d-b4c3-f96f4a23e80b','fd66c0f7-3429-4563-a12e-33d46d51b40e',
   'dd0fc24b-96f3-4e36-8743-cc3dbef149e8','8ea9a47d-6468-4d00-a486-96e1c1dc53e2',
   '40f41b6b-3086-476e-b588-99394471ded6','6323da11-ee0e-43fa-8175-9b098cff24c4',
@@ -2177,7 +2178,7 @@ const IMGS=[
   '28f57a97-429a-414a-993e-2e3a4f914ade','b214eb42-f078-4c2c-baa1-35483a304615',
   '4966c1fa-52c8-4c4f-b70b-42a4484c4115'
 ];
-const iurl=id=>`${BASE}${id}.jpg?b=samsamm2&d=720x480`;
+const iurl=id=>id.includes('/')?id:`${BASE}${id}.jpg?b=samsamm2&d=720x480`;  // 'gallery/…' = 직접 올린 사진
 
 // Gallery
 (function(){
